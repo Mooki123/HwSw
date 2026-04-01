@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Streamlit
+.streamlit/
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (don't commit data)
+mongo_data/
+
+# Testing
+.pytest_cache/
+tests/__pycache__/
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
